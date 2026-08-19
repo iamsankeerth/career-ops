@@ -1,0 +1,108 @@
+{
+  "lang": "en",
+  "page_format": "a4",
+  "candidate": {
+    "name": "Sankeerth Masetty",
+    "phone": "+91-6309884076",
+    "email": "sankeerthmvsr@gmail.com",
+    "location": "Hyderabad, Telangana | Open to relocate to Jaipur, Rajasthan"
+  },
+  "sections": {
+    "summary": "Professional Summary",
+    "competencies": "Core Competencies",
+    "experience": "Internship Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "certifications": "Certifications",
+    "skills": "Technical Skills"
+  },
+  "summary": "2025 B.E. (Information Technology) graduate with strong programming and analytical skills across Python, Java, JavaScript, and SQL. Internship experience in software development, API integrations, and applied ML systems. Eager to learn and grow in a professional environment. Seeking a fresher CS/IT role with IndiaFirst Life Insurance in Jaipur, Rajasthan.",
+  "competencies": [
+    "Programming & Problem Solving",
+    "Analytical Skills",
+    "Full-Stack Development",
+    "API Integrations",
+    "Data-Driven Development",
+    "Cross-Functional Collaboration",
+    "Agile Team Delivery",
+    "Technical Documentation"
+  ],
+  "experience": [
+    {
+      "company": "Samyama.ai",
+      "role": "SDE Intern",
+      "location": "Hyderabad",
+      "dates": "Nov 2025 – Jan 2026",
+      "bullets": [
+        "Built a domain-specific Small Language Model using Python and Transformers, applying sequence distillation to reduce response latency by 2.3 seconds.",
+        "Processed 35,506 synthetic training examples with strict JSON schema validation for structured reasoning and safety-aware outputs.",
+        "Applied analytical rigor to model evaluation, fine-tuning outputs for consistent post-session feedback and reliable inference behavior."
+      ]
+    },
+    {
+      "company": "Poditivity Connect",
+      "role": "Founder's Office & Growth (promoted to General Manager)",
+      "location": "Hyderabad",
+      "dates": "Oct 2024 – Jul 2025",
+      "bullets": [
+        "Promoted from Founder's Office Intern to General Manager, leading a 14-person team across operations, research, strategy, and growth.",
+        "Increased social media engagement by 40% through data-informed content strategy, digital campaigns, and influencer partnerships.",
+        "Prepared market research reports and leadership presentations to support growth strategy and cross-functional decision-making."
+      ]
+    },
+    {
+      "company": "CloudSire Solutions LLP",
+      "role": "Integration Engineer Intern",
+      "location": "Hyderabad",
+      "dates": "Nov 2023 – May 2024",
+      "bullets": [
+        "Integrated Botsonic chatbot with Jira API to automate ticket creation for unresolved customer queries, reducing manual support handoffs by 45%.",
+        "Automated Salesforce-to-Mailchimp lead workflows and Outlook-to-ServiceNow notifications via Slack, processing ~100 tickets weekly.",
+        "Validated cross-platform integrations using Postman and SQL-backed workflows to improve real-time communication reliability."
+      ]
+    },
+    {
+      "company": "RCI (Research Center Imarat)",
+      "role": "Front-end Engineer Intern",
+      "location": "Hyderabad",
+      "dates": "Apr 2023 – Oct 2023",
+      "bullets": [
+        "Developed a secure intranet collaboration platform using Django, HTML, CSS, and Bootstrap with real-time chat and two-factor authentication.",
+        "Built project and request-tracking features to improve internal communication and coordination across departments."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bridging Learning Gaps",
+      "tech": "OpenCV, MediaPipe, Flask, CNN-LSTM",
+      "description": "Built a real-time Tamil Sign Language to text system achieving 93.7% accuracy, with a Flask web interface for live gesture recognition and text/audio output."
+    }
+  ],
+  "education": [
+    {
+      "title": "B.E. in Information Technology (equivalent to B.Tech CS/IT)",
+      "org": "MVSR Engineering College",
+      "year": "2025",
+      "description": "2025 pass-out | Computer Science / Information Technology discipline"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Complete AI, Machine Learning & Data Science Bootcamp",
+      "org": "Udemy (Andrei Neagoie & Daniel Bourke)",
+      "year": ""
+    },
+    {
+      "title": "2nd Prize — Project Expo 2025 (Bridging Learning Gaps)",
+      "org": "RDC in collaboration with IIC, MVSREC",
+      "year": "2025"
+    }
+  ],
+  "skills": {
+    "Programming": "Python, Java, JavaScript, C, SQL",
+    "Frameworks & Libraries": "React, Node.js, FastAPI, Flask, Django, Bootstrap, Transformers (LLM)",
+    "Analytical & AI/ML": "Data analysis, model evaluation, OpenCV, MediaPipe, CNN-LSTM, synthetic data generation",
+    "Tools & Platforms": "GitHub, Jupyter Notebook, Postman, Jira, Salesforce, ServiceNow, Slack, Celigo, Digibee, Mailchimp"
+  }
+}
